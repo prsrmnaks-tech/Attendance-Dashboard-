@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+    margin:0px;
+    padding:0px;
+}
+body{
+    font-family: Arial, sans-serif;
+  background-color: #ebecedc5;
+}
+.header {
+    background-color: #506be0;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.5;
+}
+.header-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 30px;
+    text-align: center;
+}.header-title2{
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 30px;
+    text-align: center;
+    padding:20px;
+    background-color:#506be0;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 8px 0 4px;
+  text-align: center;
+    margin-top: 10px;
+    border-radius: 8px;
+
+}
+#attendence-form {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 30px ;
+    padding: 20px;
+    background-color: #506be0;
+  font-size: 14px;
+  color: #f1f4ff;
+  margin-top: 6px;
+    text-align: center; 
+    border: #2e2e2e 1px solid;  
+      
+}
+#attendence-form:hover{
+    transition: all 0.3s ease;
+    transform: scale(1.005);
+}
+.form-label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    padding: 5px;
+    width: 100%;
+
+}
+.container{
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+input[type="text"], input[type="number"], textarea, select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.form-label:hover{
+    transition: all 0.3s ease;
+    transform: scale(1.05);
+}
+#attendence-table {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+    
+    
+}
+/* Color refresh */
+body {
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08);
+  color: #172033;
+}
+
+h1 {
+  color: #123c69;
+}
+
+h2 {
+  color: #123c69;
+}
+
+h3 {
+  color: #123c69;
+}
+
+label {
+  color: #243b53;
+  font-weight: 600;
+}
+
+form {
+  background-color: #ffffff;
+  border: 1px solid #d8e2ef;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(23, 32, 51, 0.12);
+}
+
+input {
+  background-color: #fbfdff;
+  color: #172033;
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+}
+
+select {
+  background-color: #fbfdff;
+  color: #172033;
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+}
+
+textarea {
+  background-color: #fbfdff;
+  color: #172033;
+  border: 1px solid #c8d6e5;
+  border-radius: 6px;
+}
+
+button {
+  background: linear-gradient(135deg, #2f80ed, #00b894);
+  color: #ffffff;
+  border: 0;
+  border-radius: 10px;
+  padding:10px 16px;
+  cursor: pointer;
+}
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(47,128,237,0.18);
+}
+
+table {
+  background-color: #ffffff;
+  border: 1px solid #d8e2ef;
+  border-collapse: collapse;
+  box-shadow: 0 10px 24px rgba(23, 32, 51, 0.1);
+}
+
+th {
+  background-color: #123c69;
+  color: #ffffff;
+  border: 1px solid #1d5f96;
+  margin:auto;  
+}
+
+td {
+  background-color: #f9fbff;
+  color: #172033;
+  border: 1px solid #d8e2ef;
+}
+
+/* Zebra striping and compact cells */
+tbody tr:nth-child(even) td {
+  background-color: #f2f7ff;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+}
+
+.header, .footer {
+  color: #fff;
+}
+
+th, td {
+  padding: 8px 12px;
+  text-align: left;
+}
+
+
+a {
+  color: #2f80ed;
+}
+.footer{
+    background-color: #506be0;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.5;
+}
